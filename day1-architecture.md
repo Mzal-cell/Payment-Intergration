@@ -45,3 +45,4 @@ Safaricom cannot "see" a server running on localhost:5000. It lives only on your
 *Logic Errors*: If your callback route doesn't immediately send a ResultCode: 0 back to Safaricom, or if your database logic fails, the transaction completes on the phone, but website will still show the order as "Pending."
 
 *The Result*: Customer gets a confirmation SMS but no service, leading to manual reconciliations, which defeats the purpose of the API.
+h
